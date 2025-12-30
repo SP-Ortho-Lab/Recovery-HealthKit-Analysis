@@ -1,0 +1,75 @@
+{
+    "data_directory": "*REPLACE WITH DATA FOLDER DIRECTORY*",
+    "database_file": "database.xlsx",
+    "debug": true,
+    "filter_keywords": [
+        "ActiveEnergyBurned",
+        "BasalEnergyBurned",
+        "AppleExerciseTime",
+        "AppleStandTime",
+        "StepCount",
+        "FlightsClimbed",
+        "AppleWalkingSteadiness",
+        "WalkingSpeed",
+        "WalkingStepLength",
+        "WalkingAsymmetryPercentage",
+        "WalkingDoubleSupportPercentage",
+        "StairAscentSpeed",
+        "StairDescentSpeed",
+        "SixMinuteWalkTestDistance"
+    ],
+    "clean_prefixes": [
+        "HKQuantityTypeIdentifierFlightsClimbed",
+        "HKQuantityTypeIdentifierStepCount",
+        "HKQuantityTypeIdentifierBasalEnergyBurned",
+        "HKQuantityTypeIdentifierActiveEnergyBurned"
+    ],
+    "aggregation_mean_prefixes": [
+        "HKQuantityTypeIdentifierWalkingDoubleSupportPercentage",
+        "HKQuantityTypeIdentifierWalkingStepLength",
+        "HKQuantityTypeIdentifierStairAscentSpeed",
+        "HKQuantityTypeIdentifierStairDescentSpeed",
+        "HKQuantityTypeIdentifierWalkingAsymmetryPercentage",
+        "HKQuantityTypeIdentifierWalkingSpeed",
+        "HKQuantityTypeIdentifierAppleWalkingSteadiness"
+    ],
+    "iphone_prefixes": [
+        "HKQuantityTypeIdentifierWalkingStepLength",
+        "HKQuantityTypeIdentifierWalkingSpeed",
+        "HKQuantityTypeIdentifierWalkingDoubleSupportPercentage",
+        "HKQuantityTypeIdentifierWalkingAsymmetryPercentage",
+        "HKQuantityTypeIdentifierSixMinuteWalkTestDistance",
+        "HKQuantityTypeIdentifierAppleWalkingSteadiness"
+    ],
+    "apple_watch_prefixes": [
+        "HKQuantityTypeIdentifierStepCount",
+        "HKQuantityTypeIdentifierStairAscentSpeed",
+        "HKQuantityTypeIdentifierStairDescentSpeed",
+        "HKQuantityTypeIdentifierFlightsClimbed",
+        "HKQuantityTypeIdentifierBasalEnergyBurned",
+        "HKQuantityTypeIdentifierAppleStandTime",
+        "HKQuantityTypeIdentifierAppleExerciseTime",
+        "HKQuantityTypeIdentifierActiveEnergyBurned"
+    ],
+    "basal_energy_not_worn_threshold": 800.0,
+    "basal_energy_prefix": "HKQuantityTypeIdentifierBasalEnergyBurned",
+    "analysis_weeks": 12,
+    "device_worn_summary_step_threshold": 100,
+    "device_worn_summary_period_days": 90,
+    "metric_map": {
+        "HKQuantityTypeIdentifierAppleStandTime": "StandTime",
+        "HKQuantityTypeIdentifierActiveEnergyBurned": "ActiveEnergy",
+        "HKQuantityTypeIdentifierAppleExerciseTime": "ExerciseTime",
+        "HKQuantityTypeIdentifierAppleWalkingSteadiness": "WalkingSteadiness",
+        "HKQuantityTypeIdentifierBasalEnergyBurned": "BasalEnergy",
+        "HKQuantityTypeIdentifierFlightsClimbed": "FlightsClimbed",
+        "HKQuantityTypeIdentifierSixMinuteWalkTestDistance": "SixMinWalkDist",
+        "HKQuantityTypeIdentifierStairAscentSpeed": "StairAscentSpeed",
+        "HKQuantityTypeIdentifierStairDescentSpeed": "StairDescentSpeed",
+        "HKQuantityTypeIdentifierStepCount": "StepCount",
+        "HKQuantityTypeIdentifierWalkingAsymmetryPercentage": "WalkAsymPct",
+        "HKQuantityTypeIdentifierWalkingDoubleSupportPercentage": "WalkDoubleSupportPct",
+        "HKQuantityTypeIdentifierWalkingSpeed": "WalkingSpeed",
+        "HKQuantityTypeIdentifierWalkingStepLength": "WalkStepLength"
+    }
+}
